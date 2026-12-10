@@ -1,0 +1,6 @@
+{
+  "name": "EWS Gedung - Ganesha Operation",
+  "description": "Sistem Informasi Early Warning System Manajemen Sewa Gedung dan Pengajuan Gedung Ganesha Operation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
